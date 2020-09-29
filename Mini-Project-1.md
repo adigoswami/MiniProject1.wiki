@@ -1,4 +1,3 @@
-# Mini Project 1
 ### Authors:
 * Aditya Goswami
 * Lambros Mertzanis
