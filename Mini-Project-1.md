@@ -2,7 +2,7 @@
 * Aditya Goswami
 * Lambros Mertzanis
 
-This page is a summary of five papers about path planning form the ICRA conference of 2019.
+This page is a summary of five papers about _path planning_ from the ICRA conference of 2019.
 ### Covered papers:
 * "Turn-minimizing multirobot coverage." by Isaac Vandermeulen, Roderich Groß, and Andreas Kolling
 * "PRIMAL: Pathfinding via reinforcement and imitation multi-agent learning." by Guillaume Sartoretti, Justin Kerr, Yunfei Shi, Glenn Wagner, TK Satish Kumar, Sven Koenig, and Howie Choset
