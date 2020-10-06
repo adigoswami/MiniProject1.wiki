@@ -4,7 +4,7 @@
 
 This page is a summary of five papers about _path planning_ from the ICRA conference of 2019.
 ### Covered papers:
-* "Turn-minimizing multirobot coverage." by Isaac Vandermeulen, Roderich Groß, and Andreas Kolling
+* ["Turn-minimizing multirobot coverage." by Isaac Vandermeulen, Roderich Groß, and Andreas Kolling](https://github.com/adigoswami/MiniProject1/wiki/Paper-1)
 * "PRIMAL: Pathfinding via reinforcement and imitation multi-agent learning." by Guillaume Sartoretti, Justin Kerr, Yunfei Shi, Glenn Wagner, TK Satish Kumar, Sven Koenig, and Howie Choset
 * "Coordinating multi-robot systems through environment partitioning for adaptive informative sampling." by Nicholas Fung, John Rogers, Carlos Nieto, Henrik I. Christensen, Stephanie Kemna, and Gaurav Sukhatme
 * "Multi-robot informative path planning with continuous connectivity constraints." by Ayan Dutta, Anirban Ghosh, and O. Patrick Kreidl
