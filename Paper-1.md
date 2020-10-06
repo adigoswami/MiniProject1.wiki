@@ -10,4 +10,4 @@ Still, there are certainly gray areas such as situations where the robots have t
 
 One of the open challenges that remain yet to be addressed is the TSP problem which if this algorithm is able to come through all the aforementioned challenges could become an NP problem instead of an NP-Hard problem.
 
-[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1)
+[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
