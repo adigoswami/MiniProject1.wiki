@@ -11,4 +11,4 @@ kinetic energy are related by the formula:
 
 This is <em>t</em> <sup>total</sup> text.
 
-This is some <sub>subscript</sub> text.
+This is <em>t</em><sub>subscript</sub> text.
