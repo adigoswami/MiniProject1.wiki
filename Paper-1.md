@@ -9,3 +9,5 @@ The paper is indeed able to address the problem of coverage by providing a novel
 Still, there are certainly gray areas such as situations where the robots have to start from one initial point, or what if more of the lines of the perimeter is neither horizontal nor vertical? If these questions can be answered, then surely this algorithm will be a novel tool to address the coverage problem in path planning.
 
 One of the open challenges that remain yet to be addressed is the TSP problem which if this algorithm is able to come through all the aforementioned challenges could become an NP problem instead of an NP-Hard problem.
+
+[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1)
