@@ -8,9 +8,11 @@ the relativistic mass, m.
 The ratio of the momentum to the velocity is
 the relativistic mass, m.
 
-![f3]
+![](<http://chart.apis.google.com/chart?cht=tx&chl=Z>)
 
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=d=\frac{t_3}{\sqrt{1-{\frac{v^2}{d^3}}}}
+![](<http://chart.apis.google.com/chart?cht=tx&chl=t_{total} = \left(\frac{l_{path}}{v_{robot}} \right) + n_{turn} v_{turn}>)
+
+![](<http://chart.apis.google.com/chart?cht=tx&chl=d=\frac{t_3}{\sqrt{1-{ \frac{v^2}{d^3}}}}>)
 
 This *u<sup>turn</sup>* looks fine.
 
