@@ -9,6 +9,6 @@ kinetic energy are related by the formula:
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 
-This is some <sup>superscript</sup> text.
+This is <em>t</em> <sup>total</sup> text.
 
 This is some <sub>subscript</sub> text.
