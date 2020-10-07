@@ -1,7 +1,5 @@
 [Mini Project 1](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1)
 
-[Draft](https://github.com/adigoswami/MiniProject1/wiki/Draft)
-
 [Paper 1](https://github.com/adigoswami/MiniProject1/wiki/Turn-Minimizing-Multirobot-Coverage)
 
 [Paper 2](https://github.com/adigoswami/MiniProject1/wiki/PRIMAL:-Pathfinding-via-Reinforcement-and-Imitation-Multi--agent-Learning)
