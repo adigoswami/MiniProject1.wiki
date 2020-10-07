@@ -1,4 +1,4 @@
-[Mini Project 1](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1)
+[Main page](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1)
 
 [Paper 1](https://github.com/adigoswami/MiniProject1/wiki/Turn-Minimizing-Multirobot-Coverage)
 
