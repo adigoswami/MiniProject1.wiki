@@ -14,4 +14,6 @@ When the UAV has finished going through a cell and before it is ready to begin g
 * Stop to recharge, fly to the beginning of the next cell, stop to recharge.
 * Stop to recharge and get transferred to the next cell by the UGV whilst charging.
 
+The main objective of this paper is to decide in which order to visit the cells, from which side to enter each cell and which of the 5 recharging policies to follow after exiting each cell.
+
 [Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
