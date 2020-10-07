@@ -5,9 +5,7 @@ One robust way to guarantee communication is continuous connectivity. This is eq
 
 Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm are shown by exploiting the submodularity property of mutual information. 
 
-In this paper, the bipartite graph matching technique is used to solve MIPP while continuous connectivity constraint is imposed using another graph-theoretic concept – minimal node separators.
-
-The problem setup includes n robots in the environment equipped with a data-collecting sensor – camera. Robots form a connected network such that each can communicate directly or via other robots (multi-hop fashion). The set of locations are called the points of interest (POI). Every robot has fixed budget B which indicates the number of poi’s it can visit. VP is the list of visited locations (poi) and UP is the list of not-visited locations which all are recorded and maintained in some data structure by the base station. The path is pi: a list of poi that it has visited during the exploration process. The objective is to follow maximum informative paths such that path length is at most B.
+In this paper, the bipartite graph matching technique is used to solve MIPP while continuous connectivity constraint is imposed using another graph-theoretic concept – minimal node separators. There are discrete locations that need to be visited by the robots, called points of interest (POI). The main objective is to visit as many of them so that the collected information can be maximised. The central limitation is that there is a strict maximum number of points that each robot is allowed to visit.
 
 Using the Gaussian process on the informative locations (poi) entropy maximization is done to find the unvisited locations in the environment that contain the highest amount of uncertainty. Good entropy can be obtained based on a subset of VP (visited poi) which reduced the computational complexity.
 
