@@ -1,7 +1,5 @@
 By *Isaac Vandermeulen, Roderich Groß, and Andreas Kolling*
 
-[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
-
 Coverage is an essential primitive for path planning, a crucial fundamental for autonomous mobile robots that let robots find the shortest - or otherwise optimal - paths between two points. Coverage is an open-ended problem in the field of robotics pertaining to path planning which can range from as simple as a paintbrush and a lawnmower to as complex as a land rover in human rescue or even a mars rover. The aim is to cover the maximum of the target area in the minimum time while respecting the constraints of the problem. The majority of past work, tried to minimize time by minimizing distance. That however, implies that speed remains constant throught the route. In reality though speed varies and particularly it decreases when a robot needs to make a turn. That is why this work tries to minimize time by minimizing the number of turns.
 
 This paper presented a new multi-robot coverage planner that explicitly considers turn minimization and works for most of the polygonal environment. The goal which is minimization of mission time is defined as
