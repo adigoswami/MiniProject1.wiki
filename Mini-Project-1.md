@@ -5,6 +5,13 @@
 ## Introduction
 This page is a summary of five papers about _path planning_ from the ICRA conference of 2019.
 
+All these papers involve multiple robots (also known as agents) working together for a common goal. Such a goal could be:
+* Inspecting infrastructure such as a water dam for damage due to corrosion.
+* Monitoring a large farm for spots where pesticide needs to be applied.
+* Detecting the source of a wildfire.
+* Rescuing a skier trapped in the snow.
+* Searching for survivors after an earthquake.
+
 ## Covered papers
 (Click on each paper to see its summary.)
 * ["Turn-minimizing multirobot coverage." by Isaac Vandermeulen, Roderich Groß, and Andreas Kolling](<https://github.com/adigoswami/MiniProject1/wiki/Turn-Minimizing-Multirobot-Coverage>)
