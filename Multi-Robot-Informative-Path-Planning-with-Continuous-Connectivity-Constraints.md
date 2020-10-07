@@ -4,18 +4,18 @@ Multi-robot informative path planning (MIPP) is a practical yet computationally 
 
 The paper’s primary contributions are as follows:
 
-    • To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
-    • an integer programming formulation which is 
-        ◦ experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
-        ◦ theoretically proved to be a deadlock and livelock free.
+    * • To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
+*     • an integer programming formulation which is 
+*         ◦ experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
+*         ◦ theoretically proved to be a deadlock and livelock free.
 
 Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm is shown by exploiting the submodularity property of mutual information. 
 
 Connectivity constraints can be primarily classified into three types: continuous, periodic, and recurrent.
 
-    • In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
-    • In periodic connectivity, the robots are to form a connected network after every t time units.
-    • In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
+    * • In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
+*     • In periodic connectivity, the robots are to form a connected network after every t time units.
+*     • In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
 
 In this paper, the bipartite graph matching technique is used to solve MIPP while continuous connectivity constraint is imposed using another graph-theoretic concept – minimal node separators.
 
