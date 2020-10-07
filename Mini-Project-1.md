@@ -11,6 +11,11 @@ All these papers involve multiple robots (also known as agents) working together
 * Detecting the source of a wildfire.
 * Rescuing a skier trapped in the snow.
 * Searching for survivors after an earthquake.
+* Moving objects freely around a factory without being limited to fixed assebly line positions.
+
+In the case of a single robot, these problems are either solved or their solution depends on advancement in other research areas such as computer vision. The multi-robot case suffers from the curse of dimensionality which mandates a need for novel creative solutions. In terms of time complexity, most of these problems are NP-hard. This implies that optimal solutions can be found in a timely manner only when utilising a very small amount of robots, commonly less than 10. Alternatively, one can resort to approximate solutions which are attractive when tight approximation bounds can be proved. Specialisation can break the curse of dimensionality. Many NP-hard problems have specific subcases that have optimal polynomial solutions. The interesting research challenge is to find the right assumptions that generate polynomial algorithmic problems that answer important practical questions.
+
+A vital sub-area of path planning that strongly relates to the papers summarised here is coverage. Robots are equiped with sensors. These sensors have a limited range and at any given moment they can only collect data from a small area in their vicinity. But the robots need to cover a much larger area. How can the robots coordinate their movements in order to cover the entire area as fast as possible? This is the fundamental question that connects the papers included in this summary. Arguably, none of these papers is truly groundbreaking. Nonetheless they all are valueable and noteworthy for they all add a unique flair to the problem of coverage by adding a meaningful improvement to a different aspect of the problem.
 
 ## Covered papers
 (Click on each paper to see its summary.)
