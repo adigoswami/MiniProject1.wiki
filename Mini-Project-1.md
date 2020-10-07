@@ -27,4 +27,5 @@ A vital sub-area of path planning that strongly relates to the papers summarised
 
 ## Conclusion
 Planning and Decision-making are critical components of autonomy in robotic systems. These components are responsible for making decisions that range from path planning and motion planning to coverage and task planning to take actions that help robots understand the world around them better. And that’s why are co-related. These papers have dealt with problems pertaining to coverage, exploration, path planning (coordination) under constraints, etc. All of these are address to achieve autonomy which is further helps in decision-making in complex scenarios where the situation can be time-sensitive or some depending on some other parameter. 
+
 To conclude, all of the above-mentioned problems are one or the other way connected to decision-making since all of these falls under the umbrella of achieving autonomy in the robotic system.
