@@ -3,19 +3,17 @@
 Multi-robot informative path planning (MIPP) is a practical yet computationally challenging problem. The goal is to plan n collision-free robot paths, which maximizes the information collected. Finding an optimal solution for the MIPP problem is known to be NP-Hard. Communication constraints further complicate this problem. One such constraint is continuous connectivity where the robots are required to explore a certain region while maintaining a connection among themselves while exploring. Usually, the collected information is shared with a fixed or a mobile base station directly or in a multi-hop fashion. The base station decides the next set of disjoint locations for robots to visit. This paper uses a mobile base station, which is a robot with powerful processing and storage capabilities. Applications of this problem include surveillance, search and rescue missions, etc.
 
 The paper’s primary contributions are as follows:
-
-    * • To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
-*     • an integer programming formulation which is 
-*         ◦ experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
-*         ◦ theoretically proved to be a deadlock and livelock free.
+* To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
+*     an integer programming formulation which is 
+*         experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
+*         theoretically proved to be a deadlock and livelock free.
 
 Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm is shown by exploiting the submodularity property of mutual information. 
 
 Connectivity constraints can be primarily classified into three types: continuous, periodic, and recurrent.
-
-    * • In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
-*     • In periodic connectivity, the robots are to form a connected network after every t time units.
-*     • In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
+* In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
+* In periodic connectivity, the robots are to form a connected network after every t time units.
+* In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
 
 In this paper, the bipartite graph matching technique is used to solve MIPP while continuous connectivity constraint is imposed using another graph-theoretic concept – minimal node separators.
 
