@@ -12,6 +12,7 @@ The paper’s primary contributions are as follows:
 Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm is shown by exploiting the submodularity property of mutual information. 
 
 Connectivity constraints can be primarily classified into three types: continuous, periodic, and recurrent.
+
     • In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
     • In periodic connectivity, the robots are to form a connected network after every t time units.
     • In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
