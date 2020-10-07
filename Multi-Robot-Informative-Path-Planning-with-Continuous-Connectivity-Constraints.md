@@ -1,7 +1,5 @@
 *By Ayan Dutta, Anirban Ghosh, and O. Patrick Kreidl*
 
-[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
-
 Multi-robot informative path planning (MIPP) is a practical yet computationally challenging problem. The goal is to plan n collision-free robot paths, which maximizes the information collected. Finding an optimal solution for the MIPP problem is known to be NP-Hard. Communication constraints further complicate this problem. One such constraint is continuous connectivity where the robots are required to explore a certain region while maintaining a connection among themselves while exploring. Usually, the collected information is shared with a fixed or a mobile base station directly or in a multi-hop fashion. The base station decides the next set of disjoint locations for robots to visit. This paper uses a mobile base station, which is a robot with powerful processing and storage capabilities. Applications of this problem include surveillance, search and rescue missions, etc.
 
 The paper’s primary contributions are as follows:
