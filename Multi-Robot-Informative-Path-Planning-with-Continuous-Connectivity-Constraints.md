@@ -5,8 +5,8 @@ Multi-robot informative path planning (MIPP) is a practical yet computationally 
 The paper’s primary contributions are as follows:
 * To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
 * an integer programming formulation which is 
- * experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
- * theoretically proved to be a deadlock and livelock free.
+ ** experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
+ ** theoretically proved to be a deadlock and livelock free.
 
 Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm is shown by exploiting the submodularity property of mutual information. 
 
