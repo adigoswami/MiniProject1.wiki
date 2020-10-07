@@ -14,6 +14,8 @@ When the UAV has finished going through a cell and before it is ready to begin g
 * Stop to recharge, fly to the beginning of the next cell, stop to recharge.
 * Stop to recharge and get transferred to the next cell by the UGV whilst charging.
 
-The main objective of this paper is to decide in which order to visit the cells, from which side to enter each cell and which of the 5 recharging policies to follow after exiting each cell.
+The main objective of this paper is to decide in which order to visit the cells, from which side to enter each cell and which of the 5 recharging policies to follow after exiting each cell. This decision making problem can be solved efficiently and optimally but reducing it to the generalized travelling salesman problem. Each GTSP cluster corresponds to the decisions surrounding a single boustrophedon cell. There are no edges between vertices of a single cluster. Each edge represents a transition from the end of a cell to the beginning of an other one.
+
+The paper acknowledges that it is not realist to assume that the UGV can move as fast as the UAV. As a possible remedy, they recommend multiple slow UGVs. This poses the question of what is the minimum number of UGVs required so that the UAV never has to wait for a UGV to arrive. Another modification to the model that would give rise to smarter heuristics is to allow the UAV to take off while it is being transferred.
 
 [Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
