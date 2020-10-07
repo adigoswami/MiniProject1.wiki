@@ -1,7 +1,5 @@
 *By Guillaume Sartoretti, Justin Kerr, Yunfei Shi, Glenn Wagner, TK Satish Kumar, Sven Koenig, and Howie Choset*
 
-[Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
-
 This paper deals with Multi-agent pathfinding (MAPF) using reinforcement and imitation
 learning. Unlike other state-of-the-art MAPF planners which rely on centralized planning and
 scale poorly on the number of agents, MAPF combines reinforcement and imitation
