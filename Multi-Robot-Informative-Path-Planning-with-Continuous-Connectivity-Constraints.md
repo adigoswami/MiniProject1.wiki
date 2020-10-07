@@ -1,20 +1,9 @@
 *By Ayan Dutta, Anirban Ghosh, and O. Patrick Kreidl*
 
 The goal of multi-robot informative path planning (MIPP) is to simultaneously plan paths for multiple robots while avoiding collisions such that the collected information is maximised. In order to make the right decisions, robots need to constantly communicate with each other.
-One robust way to guarantee communication is continuous connectivity. This is equivalent to constantly maintaining a connected graph where each vertex represents a robot and each edge represents a direct communication link between two robots. In this paper, or robots need to be able to communicate (either directly or indirectly) with a mobile base station, which is a robot with powerful processing and storage capabilities.
+One robust way to guarantee communication is continuous connectivity. This is equivalent to constantly maintaining a connected graph where each vertex represents a robot and each edge represents a direct communication link between two robots (both robots are in each other's communication range). In this paper, or robots need to be able to communicate (either directly or indirectly) with a mobile base station, which is a robot with powerful processing and storage capabilities. This is the first piece of work that tries to solve MIPP in the case of continuous connectivity and on top of that their solution is proven to be deadlock and livelock free.
 
-The paper’s primary contributions are as follows:
-* To use to concepts of bipartite matching for multi-robot information collection while avoiding inter-robot collision; and
-* an integer programming formulation which is 
-*  *  experimentally shown to yield effective solutions in scenarios with up to 10 robots within a reasonable time and 
-*  *  theoretically proved to be a deadlock and livelock free.
-
-Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm is shown by exploiting the submodularity property of mutual information. 
-
-Connectivity constraints can be primarily classified into three types: continuous, periodic, and recurrent.
-* In continuous connectivity, the robots must remain connected in a network throughout the exploration process.
-* In periodic connectivity, the robots are to form a connected network after every t time units.
-* In recurrent connectivity, the robots are required to form a connected network only when a robot collects new information from the environment.
+Earlier work includes the use of Gaussian Processes to the model environment and underlying spatial information. Proposals included a branch-and-bound based budgeted path planning technique to solve the problem. Theoretical approximation guarantees for this algorithm are shown by exploiting the submodularity property of mutual information. 
 
 In this paper, the bipartite graph matching technique is used to solve MIPP while continuous connectivity constraint is imposed using another graph-theoretic concept – minimal node separators.
 
