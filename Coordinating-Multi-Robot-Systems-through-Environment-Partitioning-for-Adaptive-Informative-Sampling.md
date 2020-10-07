@@ -17,6 +17,6 @@ The approach involves tasking the robots to model RSSI signals for an establishe
 
 It's nearly impossible to efficiently produce an equal partitioning. Under-partitioning is undesirable because it lead to idle robots left without a task. Hence over-partitioning (over-segmenting) is by far the most likely outcome. In this case all robots are assigned a partition to explore but some partitions do not get a robot assigned to them. In order to make sure that all partitions are explored according to their entropy, robots will periodically be reassigned to the least explored partitions (i.e. of the highest entropy).
 
-The simulation results in this paper show that the information rate-adaptive approach performed better than the nearest neighbor baseline approach in all instances. The evaluation was done using root-mean-squared error (RMSE) between ground truth (GP model of real-world data) and the GP model was created through sensor measurements by the simulated robot.
+The simulation results in this paper show that the information rate-adaptive approach performed better than the nearest neighbor baseline approach in all instances. The evaluation was done using root-mean-squared error (RMSE) between ground truth (GP model of real-world data) and the GP model was created through sensor measurements by the simulated robot. These results showcase their achievement of increased rate of information gain by effectively decreasing entropy.
 
 [Return to main page.](https://github.com/adigoswami/MiniProject1/wiki/Mini-Project-1#covered-papers)
