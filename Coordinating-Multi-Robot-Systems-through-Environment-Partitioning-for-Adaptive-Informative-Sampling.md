@@ -5,6 +5,7 @@
 In exploration tasks that are time-sensitive, it becomes crucial to minimize the repetition of work and reduce the interference of working agents. In this case, working agents are the multiple robots working together in such time-sensitive applications for example search and rescue. This introduces us to another open-ended challenge commonly faced in path planning for robots. Minimizing the repetition of work and reducing interference of robots means improving efficiency in the coordination of robots in an unknown environment (an environment which is not mapped). In these cases, spatial modeling of the environment is useful. One effective technique to create spatial modeling of the environment is by using Gaussian Process regression. When the information from each robot is used in addition to the Gaussian Process (GP) model’s prediction, it is called informative sampling. When Informative sampling locations are determined after the model has been created, it is known as off-line informative sampling, on the other hand when the robot samples the data while creating the model, it is referred to as online or adaptive informative sampling.
 
 This paper presents a multi-robot coordination approach for adaptive informative sampling in a structured environment. It includes:
+
     • Identifying high priority points of interest according to an information gain rate-adaptive metric.
     • An efficient partitioning of the environment.
     • A strategy for over segmenting a region to more deliberately coordinate multiple robots
