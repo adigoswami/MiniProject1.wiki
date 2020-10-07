@@ -26,6 +26,16 @@ A vital sub-area of path planning that strongly relates to the papers summarised
 * ["Coverage of an Environment Using Energy-Constrained Unmanned Aerial Vehicles." by Kevin Yu, Jason M. O’Kane, and Pratap Tokekar](<https://github.com/adigoswami/MiniProject1/wiki/Coverage-of-an-Environment-Using-Energy-Constrained-Unmanned-Aerial-Vehicles>)
 
 ## Conclusion
+
+Robots can't turn instantly. So the path's length and the number of turns affect the time taken by the robot to follow a path. So Paper 1 minimizes the number of turns by dividing the environment into long ranks: ones along the perimeter and others inside, oriented horizontally or vertically. This strategy reduced turns by 6.7% and the coverage time by 3.8% on average.
+
+Despite knowing only the local information, PRIMAL (Pathfinding via Reinforcement and Imitation Multi-Agent Learning) planner showed on-par performance, and even outperform state-of-the-art MAPF planners in some cases (even though MAPF planners have access to the whole state of the system). The robotic system could benefit from the online, local-information-based MAPF approach proposed in Paper 2.
+
+Paper 3 describes a multi-robot coordination approach for online informative sampling. This approach utilizes entropy reductions and maximization of expected information gained per distance traveled is implemented using a utility function. The simulation results show a faster rate of information gain mirroring lower entropy in gaussian process model.
+
+Paper 4 offers a solution for the multi-robot informative path planning (MIPP) problem under continuous connectivity constraint by using an integer program. Taking advantage of two graph-theoretic concepts: bipartite graph matching and minimal vertex separators, this paper aims to provide paths to robots that are collision-free and maximally informative while imposing connectivity constraints on their locations. Results show that his approach was able to closely model the ground-truth spatial environment.
+
 Planning and Decision-making are critical components of autonomy in robotic systems. These components are responsible for making decisions that range from path planning and motion planning to coverage and task planning to take actions that help robots understand the world around them better. And that’s why are co-related. These papers have dealt with problems pertaining to coverage, exploration, path planning (coordination) under constraints, etc. All of these are address to achieve autonomy which is further helps in decision-making in complex scenarios where the situation can be time-sensitive or some depending on some other parameter. 
+
 
 To conclude, all of the above-mentioned problems are one or the other way connected to decision-making since all of these falls under the umbrella of achieving autonomy in the robotic system.
